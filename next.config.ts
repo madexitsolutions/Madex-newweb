@@ -49,6 +49,7 @@ const nextConfig: NextConfig = {
   },
   images: {
     formats: ["image/avif", "image/webp"],
+    qualities: [75, 90],
     deviceSizes: [480, 640, 828, 1080, 1280, 1600, 1920],
     // YouTube preview thumbnails (werbevideos-portfolio) – proxied by the optimiser, so visitors don't contact Google before clicking play
     remotePatterns: [{ protocol: "https", hostname: "i.ytimg.com", pathname: "/vi/**", search: "" }],

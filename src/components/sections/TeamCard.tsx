@@ -1,12 +1,15 @@
 import Image from "next/image";
 import { Tilt } from "@/components/ui/motion";
 
-export function TeamCard({ name, role, image, priority }: { name?: string; role: string; image: string; priority?: boolean }) {
+// Real width of the photo in the 4-column team grid: square photos are enlarged by 1.25 to fill the 4:5 card
+const HD_SIZES = "(max-width: 520px) 125vw, (max-width: 1000px) 63vw, (max-width: 1400px) 31vw, 430px";
+
+export function TeamCard({ name, role, image, priority, hd }: { name?: string; role: string; image: string; priority?: boolean; hd?: boolean }) {
   return (
     <Tilt max={8} className="tc">
       <figure className="tc__fig">
         <div className="tc__img">
-          <Image src={image} alt={name ? `${name}, ${role}` : role} fill sizes="(max-width: 700px) 50vw, 25vw" priority={priority} />
+          <Image src={image} alt={name ? `${name}, ${role}` : role} fill sizes={hd ? HD_SIZES : "(max-width: 700px) 50vw, 25vw"} quality={hd ? 90 : undefined} priority={priority} />
         </div>
         <figcaption className="tc__cap">
           {name && <strong>{name}</strong>}

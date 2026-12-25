@@ -104,7 +104,7 @@ export default function TeamPage() {
               <StaggerGroup className={`tm__grid tm__grid--${g.members.length}`}>
                 {g.members.map((m, i) => (
                   <StaggerItem key={m.image + i}>
-                    <TeamCard role={m.role} image={m.image} />
+                    <TeamCard role={m.role} image={m.image} hd={m.hd} />
                   </StaggerItem>
                 ))}
               </StaggerGroup>
