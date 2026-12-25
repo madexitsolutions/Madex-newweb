@@ -289,7 +289,7 @@ export const teamGroups: { title: string; members: { role: string; image: string
   {
     title: "Web Developers",
     members: [
-      { role: "Leiter der Web Developers", image: "/media/2025/05/staff-eegt_1133.webp" },
+      { role: "Leiter der Web Developers", image: "/media/2026/12/leiter-web-developers.webp" },
       { role: "Web Developer", image: "/media/2024/07/dev2.webp" },
       { role: "Web Developer", image: "/media/2024/07/dev3.webp" },
       { role: "Web Developer", image: "/media/2026/01/web-2.webp" },
